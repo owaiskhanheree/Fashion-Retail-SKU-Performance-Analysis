@@ -1,56 +1,80 @@
-# Fashion Retail SKU Performance Analysis
+# Fashion & Retail SKU Performance Analysis
 
-Tableau dashboard analyzing fashion product performance across categories, pricing tiers, and seasonal trends to optimize SKU-level retail strategy.
+Interactive Tableau dashboard analyzing supermarket retail data at the SKU level across product lines, branches, and time periods to support merchandising, pricing, and inventory decisions.
 
-## Project Overview
+[![Tableau Dashboard](https://img.shields.io/badge/Tableau-Public_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/muhammad.owais.khan1934/viz/Fashion-RetailSKUPerformanceAnalysis/Dashboard2)
 
-This group project analyzes fashion and accessories retail data to evaluate product performance at the SKU level. The dashboard helps identify top-performing products, pricing patterns, and category-level trends to support merchandising and inventory decisions.
+## Business Context
 
-## Interactive Dashboard
+Retail merchandising teams need data-driven visibility into product-level performance to make informed decisions about assortment planning, pricing strategy, and inventory allocation. This project analyzes ~1,000 transaction records across six product lines and three store branches to uncover patterns in revenue generation, customer behavior, and operational efficiency.
 
-Explore the live dashboard on Tableau Public:
+## Dataset
 
-**[View Dashboard →](https://public.tableau.com/app/profile/muhammad.owais.khan1934/viz/Fashion-RetailSKUPerformanceAnalysis/Dashboard2)**
+| Attribute | Detail |
+|-----------|--------|
+| **Source** | Supermarket sales transaction records |
+| **Records** | 1,000 transactions |
+| **Time Period** | January -- March 2019 |
+| **Branches** | 3 (Yangon, Naypyitaw, Mandalay) |
+| **Product Lines** | Fashion accessories, Health and beauty, Electronic accessories, Food and beverages, Sports and travel, Home and lifestyle |
+| **Features** | Invoice ID, Branch, City, Customer type, Gender, Product line, Unit price, Quantity, Tax, Total, Date, Time, Payment method, COGS, Gross margin %, Gross income, Rating |
 
-## Key Questions Explored
+## Key Questions
 
-- Which product categories generate the highest revenue and margins?
-- How do pricing tiers affect sales volume and profitability?
-- What seasonal patterns emerge across fashion product categories?
-- Which SKUs are underperforming relative to their category benchmarks?
-- How can inventory allocation be optimized based on performance data?
+- Which product lines generate the highest revenue and gross income across branches?
+- How do customer segments (Member vs. Normal) differ in purchasing behavior?
+- What are the peak hours and days for transaction volume?
+- How does branch-level performance vary in terms of revenue and customer ratings?
+- Which payment methods are most prevalent across product categories?
 
-## Methods & Analysis
+## Dashboard Components
 
-### Data Preparation
-- Cleaned and standardized product-level transaction data
-- Created calculated fields for margin analysis and performance benchmarking
-- Segmented products by category, pricing tier, and time period
+| View | Purpose |
+|------|---------|
+| **Branch Revenue & Rating** | Compares total revenue and average customer rating across the three branches |
+| **Peak Hour Analysis** | Identifies high-traffic time windows to inform staffing and promotion scheduling |
+| **Product Line Breakdown** | Revenue and quantity distribution across six product categories |
+| **Customer Segmentation** | Member vs. Normal customer spending patterns and category preferences |
+| **Payment Analysis** | Distribution of payment methods (Ewallet, Cash, Credit card) by branch and product line |
 
-### Dashboard Components
-- **SKU Performance Matrix** — Revenue vs. margin analysis at the product level
-- **Category Breakdown** — Comparative performance across fashion categories
-- **Trend Analysis** — Seasonal and temporal patterns in sales data
-- **Pricing Analysis** — Impact of pricing strategy on volume and profitability
+## Methods
+
+1. **Data Preparation** -- Cleaned and validated transaction-level data; standardized date/time fields and created derived columns for margin analysis
+2. **Exploratory Analysis** -- Profiled revenue distribution by product line, branch, and time period to identify high-level patterns
+3. **Dashboard Design** -- Built interactive Tableau dashboard with filters for branch, product line, customer type, and date range
+4. **Insight Synthesis** -- Translated analytical findings into actionable recommendations for merchandising and operations teams
 
 ## Tools & Technologies
 
-- **Tableau** — Dashboard design and interactive visualizations
-- **Excel / CSV** — Data cleaning and preparation
-- **PowerPoint** — Project presentation and stakeholder communication
+| Tool | Use |
+|------|-----|
+| **Tableau 2024.3** | Dashboard design, calculated fields, interactive visualizations |
+| **Excel / CSV** | Data cleaning, validation, and preparation |
+| **PowerPoint** | Stakeholder presentation of methodology and findings |
 
-## Repository Contents
+## Repository Structure
 
-| File | Description |
-|------|-------------|
-| `README.md` | Project documentation |
-| `Fashion_Product_Performance-Group7.pptx` | Group presentation with methodology and findings |
+```
+.
+├── README.md
+├── Fashion_Retail_SKU_Dashboard.twbx      # Tableau packaged workbook (interactive dashboard)
+├── Fashion_Product_Performance-Group7.pptx # Group presentation with methodology and findings
+└── data/
+    └── supermarket_sales.csv              # Source dataset (1,000 transaction records)
+```
 
-## Collaborators
+## Getting Started
 
-This project was completed as part of coursework at Clark University.
+1. **View online** -- Open the [Tableau Public dashboard](https://public.tableau.com/app/profile/muhammad.owais.khan1934/viz/Fashion-RetailSKUPerformanceAnalysis/Dashboard2) in your browser
+2. **Open locally** -- Download `Fashion_Retail_SKU_Dashboard.twbx` and open in Tableau Desktop 2024.3+
+3. **Explore the data** -- The raw dataset is available in `data/supermarket_sales.csv` for independent analysis
 
-- **Muhammad Owais Khan** — [GitHub](https://github.com/owaiskhanheree) · [LinkedIn](https://www.linkedin.com/in/owaiskhann/)
+## Author
+
+**Muhammad Owais Khan**
+[GitHub](https://github.com/owaiskhanheree) | [LinkedIn](https://www.linkedin.com/in/owaiskhann/)
+
+Completed as part of graduate coursework at Clark University.
 
 ## License
 
